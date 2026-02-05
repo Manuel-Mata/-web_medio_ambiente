@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Inicio{% endblock %}
+
+{% block content %}
+<div class="text-center">
+    <h1 class="text-success">Importancia del Medio Ambiente</h1>
+    <img src="{{ url_for('static', filename='images/ambiente.jpg') }}" class="img-fluid rounded my-3">
+
+    <p class="lead">
+        El medio ambiente es fundamental para la vida en el planeta. Nos proporciona aire, agua,
+        alimentos y recursos naturales esenciales para la supervivencia humana.
+    </p>
+
+    <p>
+        Cuidar el medio ambiente significa proteger los ecosistemas, reducir la contaminación
+        y promover un desarrollo sostenible que permita a las futuras generaciones disfrutar
+        de un planeta saludable.
+    </p>
+</div>
+{% endblock %}

@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block title %}Las 3 R - Guía Ecológica{% endblock %}
+
+{% block content %}
+<div class="container py-4">
+    <div class="text-center mb-5">
+        <h1 class="display-4 text-success fw-bold">Las 3 R</h1>
+        <p class="lead text-muted">Reducir, Reutilizar y Reciclar para un futuro sostenible.</p>
+    </div>
+
+    <div class="row align-items-center mb-5">
+        <div class="col-md-6">
+            <img src="{{ url_for('static', filename='images/reciclaje.jpg') }}" 
+                 class="img-fluid rounded shadow-sm" 
+                 alt="Imagen ilustrativa de reciclaje">
+        </div>
+        <div class="col-md-6">
+            <h3 class="h4 mb-4">¿Por qué es importante?</h3>
+            <p class="text-secondary">
+                Aplicar las 3 R contribuye a disminuir la cantidad de basura, ahorrar recursos naturales 
+                y reducir significativamente la contaminación del medio ambiente.
+            </p>
+            <div class="p-3 bg-light border-start border-success border-4">
+                "Pequeñas acciones generan grandes cambios."
+            </div>
+        </div>
+    </div>
+
+    <div class="row text-center">
+        <div class="col-md-4 mb-3">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                    <div class="h1 text-success mb-3"><i class="bi bi-arrow-down-circle"></i></div>
+                    <h4 class="card-title fw-bold">Reducir</h4>
+                    <p class="card-text text-muted">Disminuir el consumo innecesario de energía, agua y productos materiales.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                    <div class="h1 text-success mb-3"><i class="bi bi-arrow-repeat"></i></div>
+                    <h4 class="card-title fw-bold">Reutilizar</h4>
+                    <p class="card-text text-muted">Dar un nuevo uso a los objetos antes de desecharlos, alargando su vida útil.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body">
+                    <div class="h1 text-success mb-3"><i class="bi bi-recycle"></i></div>
+                    <h4 class="card-title fw-bold">Reciclar</h4>
+                    <p class="card-text text-muted">Transformar los residuos mediante procesos técnicos para crear nuevos productos.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
